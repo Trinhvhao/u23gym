@@ -608,12 +608,12 @@ h3 { font: italic 800 clamp(1.6rem, 2.7vw, 2.2rem)/1.2 var(--head); text-wrap: b
 }
 @media (max-width: 380px) {
   .header__row { gap: 8px; }
-  .header .logo { font-size: 1.08rem; }
+  .header .logo { font-size: 1.3rem; }
   .header .logo b { padding-inline: 7px 11px; }
   .header .logo span { display: block; }
 }
 @media (max-width: 359px) {
-  .header .logo { font-size: .9rem; }
+  .header .logo { font-size: 1.1rem; }
   .header .badge { padding-inline: 8px; font-size: .75rem; white-space: nowrap; }
   .header .badge small { font-size: .75rem; }
 }
