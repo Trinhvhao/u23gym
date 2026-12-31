@@ -168,7 +168,7 @@ h3 { font: italic 800 clamp(1.6rem, 2.7vw, 2.2rem)/1.2 var(--head); text-wrap: b
 .hero > img, .hero__word, .hero__bands { position: absolute; }
 .hero__room { inset: 0; z-index: -5; width: 100%; height: 100%; object-fit: cover; opacity: .5; filter: grayscale(1) contrast(1.15); }
 .hero::before { content: ""; position: absolute; inset: 0; z-index: -4; background: linear-gradient(90deg, #080808 8%, rgb(8 8 8 / .72) 45%, rgb(8 8 8 / .2)); }
-.hero__word { z-index: -3; right: 4%; top: 0; height: 100%; display: flex; writing-mode: vertical-rl; font: 900 clamp(9rem, 17vw, 16rem)/.82 var(--head); font-style: italic; font-stretch: 100%; color: rgb(254 225 37 / .2); }
+.hero__word { z-index: -3; right: 4%; top: 0; height: 100%; display: flex; writing-mode: vertical-rl; font: 900 clamp(7rem, 13vw, 12.5rem)/.82 var(--head); font-style: italic; font-stretch: 100%; color: rgb(254 225 37 / .2); }
 .hero__word span:last-child { color: transparent; -webkit-text-stroke: 2px rgb(254 225 37 / .55); }
 .hero__bands { inset: 0; z-index: -2; }
 .hero__bands i { position: absolute; left: 43%; width: 95%; height: 128px; bottom: 30px; background: linear-gradient(90deg, #fff6b0, var(--yellow) 12% 70%, #d8b800); transform: rotate(-13deg); transform-origin: 0 100%; border-top: 3px solid #fffbe0; box-shadow: 0 0 46px rgb(254 225 37 / .35); }
@@ -358,7 +358,7 @@ h3 { font: italic 800 clamp(1.6rem, 2.7vw, 2.2rem)/1.2 var(--head); text-wrap: b
   .hero { height: auto; padding-top: 88vw; }
   .hero::before { background: linear-gradient(transparent 20%, var(--black) 62%); }
   .hero__room { height: 105vw; }
-  .hero__word { right: 0; height: 100vw; font-size: 34vw; }
+  .hero__word { right: 0; height: 100vw; font-size: 26vw; }
   .hero__word span:last-child { display: none; }
   .hero__front { right: 50%; top: 14px; bottom: auto; height: 118vw; transform: translateX(50%); -webkit-mask: linear-gradient(#000 70%, transparent 86%); mask: linear-gradient(#000 70%, transparent 86%); }
   .hero__bands { height: 100vw; }
@@ -605,4 +605,15 @@ h3 { font: italic 800 clamp(1.6rem, 2.7vw, 2.2rem)/1.2 var(--head); text-wrap: b
 /* Máy tính bảng: đầu trái của dải vàng tan dần, không bị cụt */
 @media (min-width: 621px) and (max-width: 1000px) {
   .hero__bands { -webkit-mask: linear-gradient(90deg, transparent 42%, #000 68%); mask: linear-gradient(90deg, transparent 42%, #000 68%); }
+}
+@media (max-width: 380px) {
+  .header__row { gap: 8px; }
+  .header .logo { font-size: 1.08rem; }
+  .header .logo b { padding-inline: 7px 11px; }
+  .header .logo span { display: block; }
+}
+@media (max-width: 359px) {
+  .header .logo { font-size: .9rem; }
+  .header .badge { padding-inline: 8px; font-size: .75rem; white-space: nowrap; }
+  .header .badge small { font-size: .75rem; }
 }
