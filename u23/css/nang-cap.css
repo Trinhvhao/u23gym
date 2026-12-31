@@ -1,0 +1,255 @@
+/* U23: nâng cấp từng section trên bố cục có sẵn. Bỏ dòng <link> tới file này là về giao diện trước. */
+:root { --u23-surface: #151515; --u23-line: rgba(255, 255, 255, 0.1); }
+
+/* Chung */
+.sis-section-title h2.sisf-m-title { font-size: clamp(26px, 3.35vw, 48px); }
+.sis-comman-background::before { opacity: 0.16; }
+.u23-fa { font-size: 24px; line-height: 1; color: var(--u23-black); position: relative; }
+.sis-btn-default.u23-ghost .sis-btn-text { background: rgba(8, 8, 8, 0.35); color: var(--u23-white); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.55); }
+.sis-btn-default.u23-ghost:hover .sis-btn-text { color: var(--u23-black); }
+@media (min-width: 992px) {
+  .container { padding-right: clamp(24px, 3vw, 48px); padding-left: clamp(24px, 3vw, 48px); }
+}
+@media (min-width: 1200px) {
+  .row > .col-xl-6:has(> .sis-section-title) { width: 58.333%; }
+  .row > .col-xl-6:has(> .sis-section-title) + .col-xl-6 { width: 41.667%; }
+}
+
+/* Hero: tối bên trái cho chữ, sáng bên phải cho người */
+.herohome-video-section .sis-hero-bg-video::before {
+  background: linear-gradient(90deg, rgba(8, 8, 8, 0.92) 0%, rgba(8, 8, 8, 0.78) 42%, rgba(8, 8, 8, 0.28) 80%), linear-gradient(0deg, rgba(8, 8, 8, 0.85) 0%, rgba(8, 8, 8, 0) 38%);
+}
+.sis-section-title h1.sis-maintitle { width: 100%; font-size: clamp(33px, 5vw, 76px); line-height: 1.24 !important; }
+.hero-videocontent .sis-text p { max-width: 60ch; }
+.card.videocard { background-color: rgba(8, 8, 8, 0.6); border: 1px solid var(--u23-line); }
+.card.videocard .card-body { gap: 10px; }
+@media (min-width: 992px) {
+  .sis-videocontent { gap: 72px; }
+  .hero-video-layout .sis-hero-video { padding-top: 96px; padding-bottom: 64px; }
+}
+
+/* Giới thiệu */
+.sis-aboutright .aboutright-image { width: calc(100% - 60px); border-radius: 8px; }
+.sis-about-spin .sis-centericon a { display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; border-radius: 50%; }
+
+@media (min-width: 992px) {
+  .sis-aboutright > figure { height: 100%; margin: 0; }
+  .sis-aboutright .aboutright-image { height: 100%; object-fit: cover; object-position: center bottom; }
+}
+
+/* Bộ môn */
+.sis-classes-grid-item__wrapper .sis-classes-grid-item__img-wrap .sis-classes-grid-item__img > a::before { background: linear-gradient(180deg, rgba(8, 8, 8, 0) 35%, rgba(8, 8, 8, 0.92) 88%); }
+.sis-classes-grid-item__wrapper .sis-classes-grid-item__content .sis-classes-grid-item__title { font-size: 24px; line-height: 1.35; }
+
+/* Có gì ở phòng tập */
+.sis-featuresbox-01 { background-color: var(--u23-surface); border: 1px solid var(--u23-line); }
+.sis-featuresbox-02 .u23-fa { color: var(--u23-yellow); }
+.sis-featuresbox-04::before { border-radius: 8px; background: linear-gradient(180deg, rgba(8, 8, 8, 0) 40%, rgba(8, 8, 8, 0.94) 78%); }
+.sis-featuresbox-04 .sis-featuresbox4-content { width: 100%; }
+@media (min-width: 768px) {
+  .sis-ourfeatures-section .col-xl-4 > .row { height: 100%; }
+  .sis-ourfeatures-section .col-xl-4 > .row > .col-12 { display: flex; flex-direction: column; }
+  .sis-featuresbox-01 { flex: 1; justify-content: space-between; }
+  .sis-featuresbox-03 img, .sis-featuresbox-04 img { width: 100%; }
+}
+
+/* Vì sao chọn U23 */
+.sis-skillbar .sis-skill-data .sis-skill-title { text-transform: none; }
+.sis-skillbar .sis-skill-data .sis-skill-no { color: var(--u23-yellow); font-family: var(--heading-font); font-stretch: 125%; font-size: 22px; }
+
+/* Ghé phòng tập */
+.sis-servicebox-01 { height: 100%; background: var(--u23-surface); border: 1px solid var(--u23-line); }
+.sis-servicebox-02::before { background: linear-gradient(90deg, rgba(8, 8, 8, 0.94) 35%, rgba(8, 8, 8, 0.4) 100%); }
+.sis-servicebox-02 h4 a { display: inline-block; font-size: clamp(26px, 2.6vw, 36px); line-height: 1.3; color: var(--u23-yellow) !important; }
+
+/* Giờ mở cửa: hôm nay nổi lên, ngày khác lùi lại */
+.schedule-day { background-color: transparent; color: var(--u23-white); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.25); }
+.is-today .schedule-day { background-color: var(--u23-yellow); color: var(--u23-black); box-shadow: none; }
+.is-today .schedule-day { font-size: 14px; line-height: 26px; white-space: nowrap; padding-left: 4px; padding-right: 4px; }
+@media (min-width: 768px) and (max-width: 1299.98px) { .is-today .schedule-day span { display: none; } }
+.is-today .schedule-card { background-color: rgba(254, 225, 37, 0.14); box-shadow: inset 0 0 0 1px rgba(254, 225, 37, 0.5); }
+
+/* Gói tập */
+.sis-pricing-plans-section .sis-pricing-table { height: 100%; border: 1px solid var(--u23-line); }
+.sis-pricing-table.sis-secondary-bg { background: var(--u23-surface); }
+.sis-pricing-table.u23-featured { background: var(--u23-yellow); border-color: var(--u23-yellow); }
+.u23-featured h2, .u23-featured p, .u23-featured .sis-pricing-list span { color: var(--u23-black) !important; }
+.u23-featured .sis-pricing-icon { background: var(--u23-black); }
+.u23-featured .sis-pricing-icon .u23-fa { color: var(--u23-yellow); }
+.u23-featured .sis-btn-icon { background-color: var(--u23-black); }
+.u23-featured .sis-btn-icon svg path { fill: var(--u23-white); }
+.u23-featured .sis-btn-default:hover .sis-btn-text::after { background: var(--u23-white); }
+.u23-featured .sis-btn-default:hover .sis-btn-icon::after { background: var(--u23-black); }
+.u23-featured .sis-pricing-list { border-top-color: rgba(8, 8, 8, 0.25); }
+.u23-featured .sis-pricing-list svg path:first-child { fill: var(--u23-black); }
+.u23-featured .sis-pricing-list svg path:last-child { fill: var(--u23-yellow); }
+
+/* Đánh giá */
+.sis-testimonialsbox .sis-author-info { flex-direction: column; align-items: flex-start !important; gap: 4px !important; margin-bottom: 0 !important; }
+.sis-testimonialsbox .sis-author-info h3 { font-size: 22px; line-height: 1.35; }
+.sis-author-info span.sis-testimonial-joinyear { padding-left: 0; white-space: nowrap; }
+.sis-author-info span.sis-testimonial-joinyear::before { content: none; }
+
+/* Hỏi đáp */
+.sis-faq-leftpart .sis-faq-image::before { background: linear-gradient(180deg, rgba(8, 8, 8, 0) 40%, rgba(8, 8, 8, 0.94) 80%); }
+
+.sis-faqcontact-information .sis-contact-infobox { gap: 20px; }
+.sis-faqcontact-information .sis-contact-box h3 { white-space: nowrap; font-size: 18px; }
+
+/* Cuối trang */
+.sis-scroll-content-section .sis-contents img { height: 96px; width: 150px; object-fit: cover; object-position: center top; border-radius: 8px; }
+.main-footer .sis-footermenu { flex-direction: row; }
+.form-section.sis-footerform .form-control { padding-left: 0; padding-right: 0; border-bottom-color: rgba(255, 255, 255, 0.35); }
+.form-section.sis-footerform .form-control:focus { border-bottom-color: var(--u23-yellow); }
+
+/* Thanh gọi nhanh trên điện thoại */
+.u23-callbar { display: none; }
+
+@media (max-width: 767.98px) {
+  .sis-videocontent { position: relative; gap: 40px; }
+  .sis-hero-video .sis-video-spin { position: absolute !important; top: -14px; right: 0; width: 84px; height: 84px; }
+  .sis-hero-video .sis-video-spin .spin-img { width: 84px; height: 84px; }
+  .sis-hero-video .sis-video-spin .sis-centericon i { font-size: 22px; }
+  .herohome-video-section .sis-hero-bg-video::before { background: linear-gradient(180deg, rgba(8, 8, 8, 0.82) 0%, rgba(8, 8, 8, 0.6) 55%, rgba(8, 8, 8, 0.9) 100%); }
+  .d-md-flex:has(> .videocard) { display: grid; grid-template-columns: 1fr 1fr; gap: 12px !important; }
+  .card.videocard.sis-box1, .card.videocard.sis-box2 { width: 100%; margin: 0; padding: 16px; }
+  .card.videocard .card-body h2 { font-size: 28px; line-height: 36px; }
+  .sis-hero-video .sis-icon-boxwrapper h3 { font-size: 15px; }
+  .sis-hero-video .sis-icon-boxwrapper.mb-0 .ms-2 { margin-left: 40px !important; }
+  .sis-testimonialsbox .sis-author-info h3 { font-size: 20px; }
+  .card.videocard p { font-size: 14px; line-height: 1.5; }
+
+  .fitness-schedule-wrapper { overflow: visible; }
+  .fitness-schedule-wrapper .row { display: block; min-width: 0 !important; width: 100%; margin: 0; }
+  .fitness-schedule-wrapper .col { display: grid; grid-template-columns: 1fr auto 20px auto; align-items: center; width: 100%; max-width: 100%; min-width: 0 !important; padding: 14px 16px !important; border-bottom: 1px solid var(--u23-line); }
+  .fitness-schedule-wrapper .col::after { content: "–"; grid-column: 3; grid-row: 1; text-align: center; color: var(--u23-white); }
+  .schedule-day, .is-today .schedule-day { margin: 0; padding: 0; text-align: left; background: none; box-shadow: none; color: var(--u23-white); }
+  .schedule-card, .is-today .schedule-card { min-height: 0; margin: 0; padding: 0; background: none; box-shadow: none; backdrop-filter: none; grid-row: 1; grid-column: 2; }
+  .schedule-card.mb-0 { grid-column: 4; }
+  .schedule-card span { position: absolute; width: 1px; height: 1px; margin: 0; overflow: hidden; clip-path: inset(50%); }
+  .schedule-card h3 { font-size: 18px; margin: 0; }
+  .fitness-schedule-wrapper .col.is-today { background: var(--u23-yellow); border-radius: 8px; border-bottom: 0; }
+  .is-today .schedule-day, .is-today .schedule-card h3, .fitness-schedule-wrapper .col.is-today::after { color: var(--u23-black); }
+
+  .sis-pricing-plans-section .sis-pricing-table { height: auto; }
+  .sis-servicebox-01 { height: auto; }
+
+  .u23-callbar { position: fixed; inset: auto 0 0; z-index: 998; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; padding: 10px 15px calc(10px + env(safe-area-inset-bottom)); background: var(--u23-black); border-top: 1px solid var(--u23-line); transform: translateY(110%); visibility: hidden; transition: transform 0.25s ease, visibility 0.25s; }
+  .u23-callbar.is-on { transform: none; visibility: visible; }
+  .u23-callbar a { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; border-radius: 4px; font-weight: 700; font-size: 16px; color: var(--u23-white); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.45); }
+  .u23-callbar a:last-child { background: var(--u23-yellow); color: var(--u23-black); box-shadow: none; }
+  .sis-back-to-top { bottom: 88px; right: 15px; }
+}
+
+/* ===== Điện thoại ===== */
+@media (max-width: 767.98px) {
+  /* Tiêu đề: phần chữ vàng luôn đứng riêng dòng, không gãy giữa cụm */
+  .sis-section-title h2.sisf-m-title { font-size: clamp(20px, 6.4vw, 40px); }
+  .sis-section-title h2.sisf-m-title .sis-text-accent { display: block; }
+
+  .sis-why-chooseus-section .sis-section-title h2.sisf-m-title .sis-text-accent { display: inline; }
+  .sis-classes-grid-item__wrapper .sis-classes-grid-item__content .sis-classes-grid-item__title { font-size: 20px; }
+
+  /* Vùng bấm tối thiểu 48px */
+  .sis-btn-default .sis-btn-text { min-height: 48px; padding-top: 10px; padding-bottom: 10px; }
+  .sis-btn-default .sis-btn-icon { width: 48px; height: 48px; }
+  .sis-comman-bottomtext a, .sis-footer-sociallist a, .main-footer .sis-footermenu a, .sis-faqcontact-information h3 a, .sis-servicebox-02 h4 a { display: inline-flex !important; align-items: center; min-height: 44px; }
+  .sis-faqcontact-information .sis-contact-box .sis-icon a { display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; position: relative; }
+
+  /* Menu */
+  .slicknav_btn { border-radius: 8px !important; }
+  body.mobile-menu-open .slicknav_nav { padding: 8px 15px 96px; }
+  .slicknav_nav li { border-bottom: 1px solid var(--u23-line); }
+  .slicknav_nav li a, body.mobile-menu-open .slicknav_nav li a { padding: 18px 0 !important; margin: 0; font-family: var(--heading-font); font-stretch: 125%; font-size: 21px; line-height: 1.4; font-weight: 700; text-transform: uppercase; color: var(--u23-white); }
+  body.mobile-menu-open .u23-callbar { transform: none; visibility: visible; }
+  body.mobile-menu-open .sis-back-to-top { visibility: hidden; opacity: 0; }
+
+  /* Hero */
+  .sis-hero-video .sis-button-group { gap: 10px !important; }
+  .sis-hero-video .sis-button-group .sisf-m-button { flex: 1 1 auto; }
+  .sis-hero-video .sis-btn-text { flex: 1; justify-content: center; }
+  .sis-hero-video .u23-ghost .sis-btn-text { border-radius: 4px; }
+  .sis-hero-video .u23-ghost .sis-btn-icon { display: none; }
+  .sis-hero-video .sis-icon-boxwrapper.mb-0 { margin-top: -8px; }
+
+  /* Giới thiệu: một ảnh ngang, chữ lên sớm hơn */
+  .sis-aboutright { display: none; }
+  .sis-aboutleft .aboutleft-image { min-height: 0; height: auto; aspect-ratio: 5 / 4; object-position: center 12%; }
+  .sis-comman-bottomtext .bottomtext-link { justify-content: center; width: 100%; }
+
+  /* Có gì ở phòng tập */
+  .sis-featuresbox-01 { flex-direction: row; align-items: center; justify-content: flex-start; gap: 16px; padding: 16px; margin-bottom: 12px; background-image: none; }
+  .sis-featuresbox-01 figure { flex: 0 0 84px; margin: 0; }
+  .sis-featuresbox-01 figure img { width: 84px; height: auto; }
+  .sis-featuresbox-content h3 { width: auto; margin-bottom: 4px; }
+  .sis-featuresbox-content p { margin: 0; }
+  .sis-featuresbox-02 { padding: 20px; }
+  .sis-featuresbox-02 h3 { margin-bottom: 14px !important; }
+  .sis-featuresbox-03 figure img { min-height: 0; aspect-ratio: 5 / 4; object-fit: cover; object-position: center 25%; }
+  .sis-featuresbox-04 figure img { min-height: 0; aspect-ratio: 1; object-fit: cover; object-position: center top; }
+  .sis-ourfeatures-section .row > .col-xl-4.mb-4 { margin-bottom: 12px !important; }
+  /* Dải chữ chạy và thanh đáy màn hình đã có cùng nội dung. */
+  .sis-ourfeatures-section .sis-comman-bottomtext { display: none; }
+
+  /* Ba điểm mạnh: xếp hàng ngang icon và chữ */
+  .sis-service-section .container { gap: 24px; }
+  .sis-service-wrapper { margin: 0; gap: 16px; align-items: stretch; }
+  .sis-service-iconbox { display: grid; grid-template-columns: 52px 1fr; gap: 16px; align-items: center; text-align: left; }
+  .sis-service-iconbox .sis-service-icon { width: 52px; height: 52px; margin: 0; }
+  .sis-service-content p { margin: 0; }
+  .sis-whychoose-iconbox .sis-icon { width: 52px; height: 52px; }
+
+  /* Gói tập */
+  .sis-pricing-plans-section .sis-pricing-info { display: grid; grid-template-columns: 52px 1fr; column-gap: 16px; align-items: center; }
+  .sis-pricing-info .sis-pricing-icon { width: 52px; height: 52px; min-width: 52px; margin-bottom: 14px; }
+  .sis-pricing-info .sis-price { margin-bottom: 14px; }
+  .sis-pricing-info .sis-price h2 { margin: 0; }
+  .sis-pricing-detail, .sis-pricing-button { grid-column: 1 / -1; }
+  .sis-pricing-detail p { margin: 0; }
+  .sis-pricing-button .sis-btn-text { flex: 1; justify-content: center; }
+  .sis-pricing-table .sis-pricing-list { margin-top: 20px; padding-top: 20px; }
+  .sis-pricing-plans-section .col-md-6.mb-4 { margin-bottom: 12px !important; }
+
+  /* Đánh giá: vuốt ngang, thẻ sau ló ra để biết còn nữa */
+  .sis-testimonials-section .row:has(.sis-testimonial-bg-video) { flex-wrap: nowrap; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-left: 15px; gap: 12px; margin: 0 -15px; padding: 0 15px; scrollbar-width: none; overscroll-behavior-x: contain; }
+  .sis-testimonials-section .row:has(.sis-testimonial-bg-video)::-webkit-scrollbar { display: none; }
+  .sis-testimonials-section .row > [class*="col-"]:has(.sis-testimonial-bg-video) { flex: 0 0 84%; width: 84%; padding: 0; margin: 0 !important; scroll-snap-align: start; }
+  .sis-testimonial-bg-video { min-height: 0; height: 100%; aspect-ratio: 4 / 5; }
+  .sis-testimonialsbox { padding: 20px; }
+  .sis-testimonialsbox .sis-author-info h3 { font-size: clamp(14px, 4.3vw, 20px); }
+  .sis-testimonialsbox .sis-author-info { margin-top: 14px; padding-top: 14px; }
+
+  /* Hỏi đáp */
+  .sis-faq-image figure img { height: 340px; min-height: 0; }
+  .sis-faq-leftpart .sis-faq-image::before { background: linear-gradient(180deg, rgba(8, 8, 8, 0) 15%, rgba(8, 8, 8, 0.88) 48%, rgba(8, 8, 8, 0.96) 100%); }
+  .sis-faqcontact-information .sis-left-lightdivider { width: 100%; margin: 8px 0; padding: 0; }
+  .sis-faqcontact-information .sis-lightdivider20 { margin: 12px 0; }
+  .sis-faqcontact-information .sis-contact-box h3 { margin: 0; line-height: 1.4; }
+  .sis-faqcontact-information h3 a { min-height: 28px; }
+  .sis-faq-accordian .accordion-item { margin-bottom: 0; padding-bottom: 0; }
+  .sis-faq-accordian { padding: 0; }
+  .sis-faq-accordian .accordion-button, .sis-faq-accordian .accordion-button:not(.collapsed) { min-height: 60px; padding: 14px 34px 14px 0; }
+  .sis-faq-accordian .accordion-body { margin: 0; padding: 0 0 18px; }
+
+  /* Cuối trang */
+  .main-footer .sis-footermenu { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 0 12px !important; }
+  .main-footer .sis-footermenu a { font-size: 16px; }
+  .sis-footer-sociallist { gap: 0 20px !important; }
+  .form-section.sis-footerform label { margin-bottom: 0; font-size: 17px; }
+  .form-section.sis-footerform .form-control { padding: 12px 0; margin-bottom: 18px; }
+  .sis-footerform .sis-btn-default, .sis-contactuspage-form .sis-btn-default { width: 100%; }
+  .sis-footerform .sis-btn-text, .sis-contactuspage-form .sis-btn-text { flex: 1; justify-content: center; }
+
+  /* Máy nhỏ và trang liên hệ */
+  .sis-hero-video .sis-video-spin, .sis-hero-video .sis-video-spin .spin-img { width: 72px; height: 72px; }
+  .sis-hero-video .sis-video-spin { top: -18px; }
+  .sis-hero-video .sis-icon-boxwrapper h3 { font-size: clamp(12px, 3.6vw, 15px); white-space: nowrap; margin: 0; }
+  .sis-featuresbox-content h3, .sis-featuresbox-02 h3 { font-size: clamp(14px, 4.1vw, 18px); }
+  .sis-featuresbox-04::before { background: linear-gradient(180deg, rgba(8, 8, 8, 0) 25%, rgba(8, 8, 8, 0.86) 58%, rgba(8, 8, 8, 0.96) 100%); }
+  .sis-contact-us-page h2.sisf-m-title .sis-text-accent { display: inline !important; }
+  .sis-contact-us-page .sis-contact-infobox h3 a, .sis-contact-us-page h3 > a { display: inline-flex !important; align-items: center; min-height: 40px; }
+}
+@media (max-width: 359.98px) {
+  .sis-hero-video .sis-btn-default .sis-btn-text { padding-left: 10px; padding-right: 10px; font-size: 14px; }
+  .u23-callbar a { font-size: 14px; }
+}

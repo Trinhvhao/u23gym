@@ -1,0 +1,6 @@
+/site/
+/tools/
+/v2/
+/.claude/
+node_modules/
+.env*

@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GYM DEMO | Gym, yoga, kickfit và lớp nhóm</title>
+  <meta name="description" content="Phòng tập gym, yoga, kickfit và Group-X. Tập thử 14 ngày miễn phí trước khi chọn gói hội viên.">
+  <meta name="theme-color" content="#080808">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23FEE125'/%3E%3Cpath d='M4 13h3v6H4zm4-4h4v14H8zm4 5h8v4h-8zm8-5h4v14h-4zm5 4h3v6h-3z' fill='%23080808'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,75..125,700..900;1,75..125,700..900&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="i-gym" viewBox="0 0 24 24"><path d="M2 12h20M6 7v10M3.5 9.5v5M18 7v10M20.500 9.500v5"/></symbol><symbol id="i-yoga" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2"/><path d="M12 8v6M12 9.500 6 14M12 9.500l6 4.500M12 14l-8 5h16z"/></symbol><symbol id="i-kick" viewBox="0 0 24 24"><path d="M7 20h8v-4c3-1 4-3 4-6 0-4-3-6-7-6S5 6 5 9.500V13c0 1.500 1 2.500 2 3zM5 11h6a2 2 0 0 0 0-4M7 16h8"/></symbol><symbol id="i-group" viewBox="0 0 24 24"><circle cx="12" cy="7" r="3"/><circle cx="4.500" cy="9" r="2"/><circle cx="19.500" cy="9" r="2"/><path d="M6.500 20c0-4 2-6.500 5.500-6.500s5.500 2.500 5.500 6.500M2 18c0-2.500 1-4 2.500-4M22 18c0-2.500-1-4-2.500-4"/></symbol><symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.500 7-12A7 7 0 0 0 5 9c0 5.500 7 12 7 12z"/><circle cx="12" cy="9" r="2.500"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.500 2"/></symbol><symbol id="i-cal" viewBox="0 0 24 24"><path d="M4 6h16v14H4zM4 10h16M8 3v5M16 3v5"/></symbol><symbol id="i-steam" viewBox="0 0 24 24"><path d="M7 4c-2 3 2 4 0 7M12 4c-2 3 2 4 0 7M17 4c-2 3 2 4 0 7M4 15h16M5 19h14"/></symbol><symbol id="i-pool" viewBox="0 0 24 24"><path d="M8 14V6a2 2 0 0 1 4 0M16 14V6a2 2 0 0 1 4 0M8 9h8M3 17c2 1.500 4 1.500 6 0s4-1.500 6 0 4 1.500 6 0M3 21c2 1.500 4 1.500 6 0s4-1.500 6 0 4 1.500 6 0"/></symbol><symbol id="i-lock" viewBox="0 0 24 24"><path d="M5 3h14v18H5zM12 3v18M8.500 11v2M15.500 11v2"/></symbol><symbol id="i-water" viewBox="0 0 24 24"><path d="M9 3h6M10 3v3L8 9v12h8V9l-2-3V3M8 14h8"/></symbol><symbol id="i-towel" viewBox="0 0 24 24"><path d="M5 4h11a3 3 0 0 1 3 3v13H8V7a3 3 0 0 0-3-3 3 3 0 0 0 0 6h3M8 16h11"/></symbol><symbol id="i-bike" viewBox="0 0 24 24"><circle cx="5.500" cy="16" r="3.500"/><circle cx="18.500" cy="16" r="3.500"/><path d="M5.500 16h7l4-6H9M18.500 16 15 6h3"/></symbol><symbol id="i-run" viewBox="0 0 24 24"><path d="M3 20h18M17 20 20 5h-3M5 17l3-4 3 2v5M8 13l3-5 4 3h2"/><circle cx="12.500" cy="5" r="1.500"/></symbol><symbol id="i-rack" viewBox="0 0 24 24"><path d="M5 21V3h14v18M5 8h14M9 8v5h6V8M12 13v5M9 18h6"/></symbol><symbol id="i-next" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol><symbol id="i-prev" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol><symbol id="i-up" viewBox="0 0 24 24"><path d="M5 15l7-7 7 7"/></symbol><symbol id="i-down" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M4 12.500 9.500 18 20 6.500"/></symbol><symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.500 2a12 12 0 0 0 5 5l2-2.500 5 2V20a1 1 0 0 1-1 1C11 21 3 13 3 5a1 1 0 0 1 1-1z"/></symbol><filter id="cutout" x="0" y="0" width="1" height="1" color-interpolation-filters="sRGB"><feColorMatrix values=".98 0 0 0 0  .14 .9 0 0 0  .1 .6 0 0 0  5 0 -5 0 1.95"/></filter></defs></svg>
+  <a class="skip" href="#main">Bỏ qua menu</a>
+
+  <header class="header">
+    <div class="wrap header__row">
+      <a class="logo" href="#main" aria-label="GYM DEMO, về đầu trang"><b>GYM</b><span>DEMO</span></a>
+      <nav class="nav" id="nav" aria-label="Menu chính">
+        <div class="drop"><button type="button" aria-expanded="false">Dịch vụ<svg class="ic" aria-hidden="true"><use href="#i-down"/></svg></button><div class="drop__box"><a href="#bo-mon" data-tab="gym"><svg class="ic" aria-hidden="true"><use href="#i-gym"/></svg>Gym</a><a href="#bo-mon" data-tab="yoga"><svg class="ic" aria-hidden="true"><use href="#i-yoga"/></svg>Yoga</a><a href="#bo-mon" data-tab="kickfit"><svg class="ic" aria-hidden="true"><use href="#i-kick"/></svg>Kickfit</a><a href="#bo-mon" data-tab="groupx"><svg class="ic" aria-hidden="true"><use href="#i-group"/></svg>Group-X</a></div></div>
+        <div class="drop"><button type="button" aria-expanded="false">Phòng tập<svg class="ic" aria-hidden="true"><use href="#i-down"/></svg></button><div class="drop__box"><a href="#phong-tap"><svg class="ic" aria-hidden="true"><use href="#i-rack"/></svg>Không gian</a><a href="#huan-luyen-vien"><svg class="ic" aria-hidden="true"><use href="#i-group"/></svg>Huấn luyện viên</a><a href="#co-so"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>Cơ sở Quận 2</a><a href="#co-so"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>Cơ sở Quận 8</a><a href="#co-so"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>Cơ sở Thủ Đức</a></div></div>
+        <a href="#hoi-vien">Hội viên</a>
+        <div class="drop"><button type="button" aria-expanded="false">Kiến thức<svg class="ic" aria-hidden="true"><use href="#i-down"/></svg></button><div class="drop__box"><a href="#kien-thuc"><svg class="ic" aria-hidden="true"><use href="#i-cal"/></svg>Bài viết</a><a href="#cong-cu"><svg class="ic" aria-hidden="true"><use href="#i-run"/></svg>Tính BMI và calo</a></div></div>
+      </nav>
+      <div class="header__cta">
+        <a class="badge badge--white" href="#tap-thu"><small>Đăng ký</small>Tập thử miễn phí</a>
+        <a class="badge" href="#hoi-vien"><small>Gói hội viên</small>Từ 806K mỗi tháng</a>
+        <button class="burger" type="button" aria-controls="nav" aria-expanded="false" aria-label="Mở menu"><i></i><i></i></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-label="Giới thiệu">
+      <img class="hero__room" src="https://images.unsplash.com/photo-1671970922029-0430d2ae122c?w=1800&q=75&auto=format" srcset="https://images.unsplash.com/photo-1671970922029-0430d2ae122c?w=960&q=75&auto=format 960w, https://images.unsplash.com/photo-1671970922029-0430d2ae122c?w=1800&q=75&auto=format 1800w" sizes="100vw" width="1800" height="1200" alt="">
+      <div class="hero__word" aria-hidden="true"><span>GYM</span><span>DEMO</span></div>
+      <div class="hero__bands" aria-hidden="true"><i></i><i></i><i></i></div>
+      <img class="hero__back" src="https://images.unsplash.com/photo-1683848644827-26d3528c6a9e?w=900&q=75&auto=format" width="900" height="1350" alt="">
+      <img class="hero__front" src="https://images.unsplash.com/photo-1683848644087-c3cb69b77d4f?w=1100&q=75&auto=format" width="1100" height="1650" alt="Nữ vận động viên khoanh tay, tóc tết, mặc áo tập">
+      <div class="wrap hero__text">
+        <h1><span>Một thẻ</span> <span>bốn bộ môn</span></h1>
+        <p>Gym, yoga, kickfit và Group-X. Tập thử 14 ngày miễn phí rồi mới chọn gói.</p>
+        <div class="actions"><a class="btn btn--yellow" href="#tap-thu">Đăng ký tập thử</a><a class="btn btn--line" href="#hoi-vien">Xem giá gói tập</a></div>
+      </div>
+    </section>
+    <div class="facts"><ul class="wrap">
+      <li><svg class="ic" aria-hidden="true"><use href="#i-gym"/></svg><span><b>4 bộ môn</b>trong một thẻ</span></li><li><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg><span><b>3 cơ sở</b>tại TP. Hồ Chí Minh</span></li><li><svg class="ic" aria-hidden="true"><use href="#i-cal"/></svg><span><b>14 ngày</b>tập thử miễn phí</span></li><li><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg><span><b>6:00 – 22:00</b>mở cửa mỗi ngày</span></li>
+    </ul></div>
+
+    <section class="section" id="bo-mon">
+      <div class="ghost" aria-hidden="true">GYM</div>
+      <div class="wrap">
+        <h2 class="title reveal">GYM DEMO<br>Khơi nguồn hứng khởi</h2>
+        <div class="tabs" role="tablist" aria-label="Bộ môn"><button role="tab" id="tab-gym" aria-controls="panel-gym" aria-selected="true"><svg class="ic" aria-hidden="true"><use href="#i-gym"/></svg>Gym</button><button role="tab" id="tab-yoga" aria-controls="panel-yoga" aria-selected="false" tabindex="-1"><svg class="ic" aria-hidden="true"><use href="#i-yoga"/></svg>Yoga</button><button role="tab" id="tab-kickfit" aria-controls="panel-kickfit" aria-selected="false" tabindex="-1"><svg class="ic" aria-hidden="true"><use href="#i-kick"/></svg>Kickfit</button><button role="tab" id="tab-groupx" aria-controls="panel-groupx" aria-selected="false" tabindex="-1"><svg class="ic" aria-hidden="true"><use href="#i-group"/></svg>Group-X</button></div>
+        <div class="split" role="tabpanel" id="panel-gym" aria-labelledby="tab-gym">
+          <div class="split__text"><h3>Chinh phục vóc dáng lý tưởng</h3><p>Huấn luyện viên chỉnh tư thế và chọn mức tạ vừa sức, để bạn tăng dần mà không vội.</p><ul class="ticks"><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Khu tạ tự do và khu máy riêng</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Hợp với người muốn tăng cơ, giảm mỡ</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Tự chọn giờ tập</li></ul><a class="btn btn--black" href="#tap-thu">Tập thử Gym</a></div>
+          <div class="slider" role="group" aria-label="Ảnh Gym">
+            <div class="slider__frame"><div class="slider__track" tabindex="0" aria-label="Ảnh Gym, kéo ngang để xem"><img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=1200&q=75&auto=format" srcset="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=960&q=75&auto=format 960w, https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=1200&q=75&auto=format 1200w" sizes="100vw" width="1200" height="800" alt="Huấn luyện viên chỉnh tư thế chống đẩy cho học viên" loading="lazy"><img src="https://images.unsplash.com/photo-1738523686534-7055df5858d6?w=1200&q=75&auto=format" srcset="https://images.unsplash.com/photo-1738523686534-7055df5858d6?w=960&q=75&auto=format 960w, https://images.unsplash.com/photo-1738523686534-7055df5858d6?w=1200&q=75&auto=format 1200w" sizes="100vw" width="1200" height="800" alt="Huấn luyện viên hướng dẫn học viên dùng máy tập" loading="lazy"><img src="https://images.unsplash.com/photo-1641337221253-fdc7237f6b61?w=1200&q=75&auto=format" srcset="https://images.unsplash.com/photo-1641337221253-fdc7237f6b61?w=960&q=75&auto=format 960w, https://images.unsplash.com/photo-1641337221253-fdc7237f6b61?w=1200&q=75&auto=format 1200w" sizes="100vw" width="1200" height="800" alt="Người đàn ông tập tay trước với tạ đơn" loading="lazy"></div>
+            <button class="arrow arrow--prev" type="button" aria-label="Ảnh trước"><svg class="ic" aria-hidden="true"><use href="#i-prev"/></svg></button><button class="arrow arrow--next" type="button" aria-label="Ảnh sau"><svg class="ic" aria-hidden="true"><use href="#i-next"/></svg></button></div>
+            <div class="dots"><button type="button" aria-label="Ảnh 1" aria-current="true"></button><button type="button" aria-label="Ảnh 2"></button><button type="button" aria-label="Ảnh 3"></button></div>
+          </div>
+        </div>
+        <div class="split" role="tabpanel" id="panel-yoga" aria-labelledby="tab-yoga" hidden>
+          <div class="split__text"><h3>Tưới mát khu vườn tinh thần</h3><p>Giáo viên hướng dẫn từng tư thế và chỉ cách làm nhẹ hơn cho người mới.</p><ul class="ticks"><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Phòng riêng, có thảm</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Hợp với người ngồi nhiều, mỏi vai lưng</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Tập theo lịch lớp</li></ul><a class="btn btn--black" href="#tap-thu">Tập thử Yoga</a></div>
+          <div class="slider" role="group" aria-label="Ảnh Yoga">
+            <div class="slider__frame"><div class="slider__track" tabindex="0" aria-label="Ảnh Yoga, kéo ngang để xem"><img src="https://images.unsplash.com/photo-1787647089668-331f6e488e86?w=1200&q=75&auto=format" srcset="https://images.unsplash.com/photo-1787647089668-331f6e488e86?w=960&q=75&auto=format 960w, https://images.unsplash.com/photo-1787647089668-331f6e488e86?w=1200&q=75&auto=format 1200w" sizes="100vw" width="1200" height="800" alt="Lớp yoga cùng tập một tư thế trên thảm" loading="lazy"><img src="https://images.unsplash.com/photo-1787647090307-706df57182d3?w=1200&q=75&auto=format" srcset="https://images.unsplash.com/photo-1787647090307-706df57182d3?w=960&q=75&auto=format 960w, https://images.unsplash.com/photo-1787647090307-706df57182d3?w=1200&q=75&auto=format 1200w" sizes="100vw" width="1200" height="800" alt="Lớp yoga ngồi giãn sườn trên thảm" loading="lazy"><img src="https://images.unsplash.com/photo-1761034114082-c2d63456a82a?w=1200&q=75&auto=format" srcset="https://images.unsplash.com/photo-1761034114082-c2d63456a82a?w=960&q=75&auto=format 960w, https://images.unsplash.com/photo-1761034114082-c2d63456a82a?w=1200&q=75&auto=format 1200w" sizes="100vw" width="1200" height="800" alt="Lớp yoga đông người tập tư thế đứng" loading="lazy"></div>
+            <button class="arrow arrow--prev" type="button" aria-label="Ảnh trước"><svg class="ic" aria-hidden="true"><use href="#i-prev"/></svg></button><button class="arrow arrow--next" type="button" aria-label="Ảnh sau"><svg class="ic" aria-hidden="true"><use href="#i-next"/></svg></button></div>
+            <div class="dots"><button type="button" aria-label="Ảnh 1" aria-current="true"></button><button type="button" aria-label="Ảnh 2"></button><button type="button" aria-label="Ảnh 3"></button></div>
+          </div>
+        </div>
+        <div class="split" role="tabpanel" id="panel-kickfit" aria-labelledby="tab-kickfit" hidden>
+          <div class="split__text"><h3>Vượt giới hạn cùng Kickfit</h3><p>Bạn học đòn cơ bản rồi ghép thành bài tập nhịp nhanh với bao cát và đích đấm.</p><ul class="ticks"><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Không cần biết võ trước</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Buổi đầu học cách đứng và quấn tay</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Tập theo lịch lớp</li></ul><a class="btn btn--black" href="#tap-thu">Tập thử Kickfit</a></div>
+          <div class="slider" role="group" aria-label="Ảnh Kickfit">
+            <div class="slider__frame"><div class="slider__track" tabindex="0" aria-label="Ảnh Kickfit, kéo ngang để xem"><img src="https://images.unsplash.com/photo-1731955139061-5d251fe4e03c?w=1200&q=75&auto=format" srcset="https://images.unsplash.com/photo-1731955139061-5d251fe4e03c?w=960&q=75&auto=format 960w, https://images.unsplash.com/photo-1731955139061-5d251fe4e03c?w=1200&q=75&auto=format 1200w" sizes="100vw" width="1200" height="800" alt="Hai người tập đấm với găng và đích" loading="lazy"><img src="https://images.unsplash.com/photo-1731955138724-e4c5b7df6961?w=1200&q=75&auto=format" srcset="https://images.unsplash.com/photo-1731955138724-e4c5b7df6961?w=960&q=75&auto=format 960w, https://images.unsplash.com/photo-1731955138724-e4c5b7df6961?w=1200&q=75&auto=format 1200w" sizes="100vw" width="1200" height="800" alt="Cô gái đeo găng xanh tập đấm" loading="lazy"><img src="https://images.unsplash.com/photo-1731955138804-bd7b0143bec4?w=1200&q=75&auto=format" srcset="https://images.unsplash.com/photo-1731955138804-bd7b0143bec4?w=960&q=75&auto=format 960w, https://images.unsplash.com/photo-1731955138804-bd7b0143bec4?w=1200&q=75&auto=format 1200w" sizes="100vw" width="1200" height="800" alt="Cô gái nghỉ tay bên bao cát" loading="lazy"></div>
+            <button class="arrow arrow--prev" type="button" aria-label="Ảnh trước"><svg class="ic" aria-hidden="true"><use href="#i-prev"/></svg></button><button class="arrow arrow--next" type="button" aria-label="Ảnh sau"><svg class="ic" aria-hidden="true"><use href="#i-next"/></svg></button></div>
+            <div class="dots"><button type="button" aria-label="Ảnh 1" aria-current="true"></button><button type="button" aria-label="Ảnh 2"></button><button type="button" aria-label="Ảnh 3"></button></div>
+          </div>
+        </div>
+        <div class="split" role="tabpanel" id="panel-groupx" aria-labelledby="tab-groupx" hidden>
+          <div class="split__text"><h3>Kích hoạt năng lượng tích cực</h3><p>Các lớp nhóm kết hợp nhịp tim, sức mạnh và nhảy, có người dẫn suốt buổi.</p><ul class="ticks"><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Tập theo nhạc cùng cả lớp</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Hợp với người dễ chán khi tập một mình</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Tập theo lịch lớp</li></ul><a class="btn btn--black" href="#tap-thu">Tập thử Group-X</a></div>
+          <div class="slider" role="group" aria-label="Ảnh Group-X">
+            <div class="slider__frame"><div class="slider__track" tabindex="0" aria-label="Ảnh Group-X, kéo ngang để xem"><img src="https://images.unsplash.com/photo-1517130038641-a774d04afb3c?w=1200&q=75&auto=format" srcset="https://images.unsplash.com/photo-1517130038641-a774d04afb3c?w=960&q=75&auto=format 960w, https://images.unsplash.com/photo-1517130038641-a774d04afb3c?w=1200&q=75&auto=format 1200w" sizes="100vw" width="1200" height="800" alt="Lớp nhóm kéo dây kháng lực theo người hướng dẫn" loading="lazy"><img src="https://images.unsplash.com/photo-1518310383802-640c2de311b2?w=1200&q=75&auto=format" srcset="https://images.unsplash.com/photo-1518310383802-640c2de311b2?w=960&q=75&auto=format 960w, https://images.unsplash.com/photo-1518310383802-640c2de311b2?w=1200&q=75&auto=format 1200w" sizes="100vw" width="1200" height="800" alt="Nhóm nữ tập với tạ tay nhỏ" loading="lazy"><img src="https://images.unsplash.com/photo-1524594152303-9fd13543fe6e?w=1200&q=75&auto=format" srcset="https://images.unsplash.com/photo-1524594152303-9fd13543fe6e?w=960&q=75&auto=format 960w, https://images.unsplash.com/photo-1524594152303-9fd13543fe6e?w=1200&q=75&auto=format 1200w" sizes="100vw" width="1200" height="800" alt="Lớp nhảy trước gương" loading="lazy"></div>
+            <button class="arrow arrow--prev" type="button" aria-label="Ảnh trước"><svg class="ic" aria-hidden="true"><use href="#i-prev"/></svg></button><button class="arrow arrow--next" type="button" aria-label="Ảnh sau"><svg class="ic" aria-hidden="true"><use href="#i-next"/></svg></button></div>
+            <div class="dots"><button type="button" aria-label="Ảnh 1" aria-current="true"></button><button type="button" aria-label="Ảnh 2"></button><button type="button" aria-label="Ảnh 3"></button></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ưu đãi: nội dung và ngày là mẫu, thay bằng ưu đãi thật -->
+    <section class="offer" id="uu-dai">
+      <img class="offer__bg" src="https://images.unsplash.com/photo-1671970922029-0430d2ae122c?w=1800&h=900&fit=crop&q=75&auto=format" srcset="https://images.unsplash.com/photo-1671970922029-0430d2ae122c?w=960&h=480&fit=crop&q=75&auto=format 960w, https://images.unsplash.com/photo-1671970922029-0430d2ae122c?w=1800&h=900&fit=crop&q=75&auto=format 1800w" sizes="100vw" width="1800" height="900" alt="" loading="lazy">
+      <i class="beam" aria-hidden="true"></i>
+      <div class="wrap"><div class="ticket">
+        <div class="ticket__pic duo"><img src="https://images.unsplash.com/photo-1600696491085-19dbbeb4f8c1?w=760&h=900&fit=crop&q=75&auto=format" width="760" height="900" alt="Cô gái tóc tết tung cú đá gối" loading="lazy"></div>
+        <div class="ticket__main"><h2 class="cap"><span class="slab slab--dark">Tặng thêm</span> <span>1 tháng tập</span></h2><p>Khi đăng ký gói 12 tháng, áp dụng ở cả ba cơ sở. Ưu đãi mẫu.</p></div>
+        <div class="ticket__stub"><span>Dùng đến hết ngày</span><b>31/01/2027</b><div class="ticket__bar" aria-hidden="true"></div><a class="btn btn--black" href="#hoi-vien">Nhận ưu đãi</a></div>
+      </div></div>
+    </section>
+
+    <section class="section" id="phong-tap">
+      <div class="wrap split">
+        <div class="split__text">
+          <h3>Không gian của bạn, mục tiêu của bạn</h3>
+          <p>Khu tạ tự do, khu máy và khu cardio tách riêng, nên bạn dễ tìm đúng thứ mình cần.</p>
+          <p>Trần tối, đèn thanh và sàn cao su giúp bạn tập trung vào từng lần nâng.</p>
+          <a class="btn btn--black" href="#co-so">Tìm phòng tập gần bạn</a>
+        </div>
+        <div class="slider" role="group" aria-label="Ảnh phòng tập">
+            <div class="slider__frame"><div class="slider__track" tabindex="0" aria-label="Ảnh phòng tập, kéo ngang để xem"><img src="https://images.unsplash.com/photo-1671970922029-0430d2ae122c?w=1200&q=75&auto=format" srcset="https://images.unsplash.com/photo-1671970922029-0430d2ae122c?w=960&q=75&auto=format 960w, https://images.unsplash.com/photo-1671970922029-0430d2ae122c?w=1200&q=75&auto=format 1200w" sizes="100vw" width="1200" height="800" alt="Khu tạ tự do với đèn trần dạng thanh" loading="lazy"><img src="https://images.unsplash.com/photo-1775993703558-e7afab02b7bd?w=1200&q=75&auto=format" srcset="https://images.unsplash.com/photo-1775993703558-e7afab02b7bd?w=960&q=75&auto=format 960w, https://images.unsplash.com/photo-1775993703558-e7afab02b7bd?w=1200&q=75&auto=format 1200w" sizes="100vw" width="1200" height="800" alt="Giá tạ đơn trong phòng tập" loading="lazy"><img src="https://images.unsplash.com/photo-1778828494354-9b717d36dc99?w=1200&q=75&auto=format" srcset="https://images.unsplash.com/photo-1778828494354-9b717d36dc99?w=960&q=75&auto=format 960w, https://images.unsplash.com/photo-1778828494354-9b717d36dc99?w=1200&q=75&auto=format 1200w" sizes="100vw" width="1200" height="800" alt="Khu máy tập trong ánh sáng tối" loading="lazy"><img src="https://images.unsplash.com/photo-1775993167276-743bbcde77e1?w=1200&q=75&auto=format" srcset="https://images.unsplash.com/photo-1775993167276-743bbcde77e1?w=960&q=75&auto=format 960w, https://images.unsplash.com/photo-1775993167276-743bbcde77e1?w=1200&q=75&auto=format 1200w" sizes="100vw" width="1200" height="800" alt="Khu máy chạy với đèn trần hình lục giác" loading="lazy"></div>
+            <button class="arrow arrow--prev" type="button" aria-label="Ảnh trước"><svg class="ic" aria-hidden="true"><use href="#i-prev"/></svg></button><button class="arrow arrow--next" type="button" aria-label="Ảnh sau"><svg class="ic" aria-hidden="true"><use href="#i-next"/></svg></button></div>
+            <div class="dots"><button type="button" aria-label="Ảnh 1" aria-current="true"></button><button type="button" aria-label="Ảnh 2"></button><button type="button" aria-label="Ảnh 3"></button><button type="button" aria-label="Ảnh 4"></button></div>
+          </div>
+      </div>
+    </section>
+    <!-- Huấn luyện viên: ảnh và tên là mẫu -->
+    <section class="section dark coach" id="huan-luyen-vien">
+      <div class="ghost" aria-hidden="true">COACH</div>
+      <i class="beam" aria-hidden="true"></i>
+      <div class="wrap">
+        <h2 class="title title--mid reveal">Người tập<br>cùng bạn</h2>
+        <p class="coach__lead">Mỗi bộ môn có huấn luyện viên riêng. Ảnh và tên ở đây là mẫu.</p>
+        <ul class="coach__list" tabindex="0" aria-label="Danh sách huấn luyện viên">
+          <li><div class="coach__pic"><img class="bw" src="https://images.unsplash.com/photo-1696005264519-4117082d2923?w=600&h=900&fit=crop&q=75&auto=format&crop=top" width="600" height="900" alt="Ảnh mẫu huấn luyện viên Gym" loading="lazy"><i aria-hidden="true">Gym</i><div class="coach__name"><b>Minh Mẫu</b><strong>Gym: tăng cơ, giảm mỡ</strong></div></div></li>
+          <li><div class="coach__pic duo"><img src="https://images.unsplash.com/photo-1645402596240-8970b0869d88?w=600&h=900&fit=crop&q=75&auto=format" width="600" height="900" alt="Ảnh mẫu huấn luyện viên Yoga" loading="lazy"><i aria-hidden="true">Yoga</i><div class="coach__name"><b>Lan Mẫu</b><strong>Yoga: giãn cơ, giữ thăng bằng</strong></div></div></li>
+          <li><div class="coach__pic"><img class="bw" src="https://images.unsplash.com/photo-1645458300302-976c183ef23c?w=600&h=900&fit=crop&q=75&auto=format" width="600" height="900" alt="Ảnh mẫu huấn luyện viên Kickfit" loading="lazy"><i aria-hidden="true">Kickfit</i><div class="coach__name"><b>Huy Mẫu</b><strong>Kickfit: đấm đá, sức bền</strong></div></div></li>
+          <li><div class="coach__pic duo"><img src="https://images.unsplash.com/photo-1645810798586-08e892108d67?w=600&h=900&fit=crop&q=75&auto=format" width="600" height="900" alt="Ảnh mẫu huấn luyện viên Group-X" loading="lazy"><i aria-hidden="true">Group-X</i><div class="coach__name"><b>Mai Mẫu</b><strong>Group-X: lớp nhóm theo nhạc</strong></div></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="co-so"><div class="wrap">
+      <h2 class="title title--mid reveal">Chọn cơ sở gần nhà</h2>
+      <div class="clubs"><article class="club"><img src="https://images.unsplash.com/photo-1775993703558-e7afab02b7bd?w=900&q=75&auto=format" width="900" height="1100" alt="Giá tạ đơn và tường vàng" loading="lazy"><div class="club__text"><h3>Quận 2</h3><p><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg>6:00 đến 22:00 mỗi ngày</p><a class="btn btn--yellow btn--small" href="#tap-thu" data-club="Quận 2">Tập thử ở Quận 2</a></div></article><article class="club"><img src="https://images.unsplash.com/photo-1671970922029-0430d2ae122c?w=900&q=75&auto=format" width="900" height="1100" alt="Khu tạ tự do với đèn trần dạng thanh" loading="lazy"><div class="club__text"><h3>Quận 8</h3><p><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg>6:00 đến 22:00 mỗi ngày</p><a class="btn btn--yellow btn--small" href="#tap-thu" data-club="Quận 8">Tập thử ở Quận 8</a></div></article><article class="club"><img src="https://images.unsplash.com/photo-1775993167276-743bbcde77e1?w=900&q=75&auto=format" width="900" height="1100" alt="Khu máy chạy với đèn trần hình lục giác" loading="lazy"><div class="club__text"><h3>Thủ Đức</h3><p><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg>6:00 đến 22:00 mỗi ngày</p><a class="btn btn--yellow btn--small" href="#tap-thu" data-club="Thủ Đức">Tập thử ở Thủ Đức</a></div></article></div>
+    </div></section>
+
+    <div class="tapes" aria-hidden="true"><div class="tape tape--dark"><div><b>GYM DEMO</b><b>GYM</b><b>YOGA</b><b>KICKFIT</b><b>GROUP-X</b><b>GYM DEMO</b><b>GYM</b><b>YOGA</b><b>KICKFIT</b><b>GROUP-X</b><b>GYM DEMO</b><b>GYM</b><b>YOGA</b><b>KICKFIT</b><b>GROUP-X</b><b>GYM DEMO</b><b>GYM</b><b>YOGA</b><b>KICKFIT</b><b>GROUP-X</b><b>GYM DEMO</b><b>GYM</b><b>YOGA</b><b>KICKFIT</b><b>GROUP-X</b><b>GYM DEMO</b><b>GYM</b><b>YOGA</b><b>KICKFIT</b><b>GROUP-X</b><b>GYM DEMO</b><b>GYM</b><b>YOGA</b><b>KICKFIT</b><b>GROUP-X</b><b>GYM DEMO</b><b>GYM</b><b>YOGA</b><b>KICKFIT</b><b>GROUP-X</b></div></div><div class="tape tape--name"><div><b>GYM DEMO</b><b>GYM</b><b>YOGA</b><b>KICKFIT</b><b>GROUP-X</b><b>GYM DEMO</b><b>GYM</b><b>YOGA</b><b>KICKFIT</b><b>GROUP-X</b><b>GYM DEMO</b><b>GYM</b><b>YOGA</b><b>KICKFIT</b><b>GROUP-X</b><b>GYM DEMO</b><b>GYM</b><b>YOGA</b><b>KICKFIT</b><b>GROUP-X</b><b>GYM DEMO</b><b>GYM</b><b>YOGA</b><b>KICKFIT</b><b>GROUP-X</b><b>GYM DEMO</b><b>GYM</b><b>YOGA</b><b>KICKFIT</b><b>GROUP-X</b><b>GYM DEMO</b><b>GYM</b><b>YOGA</b><b>KICKFIT</b><b>GROUP-X</b><b>GYM DEMO</b><b>GYM</b><b>YOGA</b><b>KICKFIT</b><b>GROUP-X</b></div></div></div>
+
+    <section class="section dark trial" id="tap-thu">
+      <img class="trial__bg" src="https://images.unsplash.com/photo-1778828494354-9b717d36dc99?w=1800&q=75&auto=format" srcset="https://images.unsplash.com/photo-1778828494354-9b717d36dc99?w=960&q=75&auto=format 960w, https://images.unsplash.com/photo-1778828494354-9b717d36dc99?w=1800&q=75&auto=format 1800w" sizes="100vw" width="1800" height="1200" alt="" loading="lazy">
+      <div class="wrap trial__grid">
+        <div>
+          <h2 class="title reveal">Tập thử<br>14 ngày miễn phí</h2>
+          <p>Bạn được dùng phòng gym, phòng yoga, lớp Group-X và phòng xông hơi trong suốt 14 ngày.</p>
+          <p>Để lại số điện thoại, nhân viên cơ sở sẽ gọi để hẹn buổi đầu.</p>
+          <ul class="ticks"><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Dùng thử cả bốn bộ môn</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Có người hướng dẫn buổi đầu</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Chưa cần mua gói</li></ul>
+        </div>
+        <form class="form js-form" novalidate data-done="Thông tin hợp lệ. Đây là bản demo nên chưa gửi đi đâu.">
+          <div class="field">
+            <label for="t-name">Họ và tên</label>
+            <input id="t-name" name="name" autocomplete="name" required aria-describedby="t-name-e">
+            <p class="error" id="t-name-e" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="t-phone">Số điện thoại</label>
+            <input id="t-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required aria-describedby="t-phone-e">
+            <p class="error" id="t-phone-e" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="t-club">Cơ sở</label>
+            <select id="t-club" name="club" required aria-describedby="t-club-e">
+              <option value="">Chọn cơ sở</option>
+              <option>Quận 2</option><option>Quận 8</option><option>Thủ Đức</option>
+            </select>
+            <p class="error" id="t-club-e" aria-live="polite"></p>
+          </div>
+          <button class="btn btn--yellow btn--full">Đăng ký tập thử</button>
+          <p class="done" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section" id="loi-ich">
+      <div class="wrap perks">
+        <div class="perk perk--pic perk--main"><img class="bw" src="https://images.unsplash.com/photo-1554284126-aa88f22d8b74?w=1200&h=1200&fit=crop&q=75&auto=format&crop=focalpoint&fp-x=.42&fp-y=.5" srcset="https://images.unsplash.com/photo-1554284126-aa88f22d8b74?w=960&h=960&fit=crop&q=75&auto=format&crop=focalpoint&fp-x=.42&fp-y=.5 960w, https://images.unsplash.com/photo-1554284126-aa88f22d8b74?w=1200&h=1200&fit=crop&q=75&auto=format&crop=focalpoint&fp-x=.42&fp-y=.5 1200w" sizes="100vw" width="1200" height="1200" alt="Nhóm người gánh tạ trong phòng tối" loading="lazy"><h2 class="cap"><span class="slab">Vào hội viên</span> <span>bạn được gì?</span></h2><p>Bốn điều có sẵn trong thẻ, từ buổi tập đầu tiên.</p></div>
+        <div class="perk perk--four"><div class="perk__icons" aria-hidden="true"><svg class="ic" aria-hidden="true"><use href="#i-gym"/></svg><svg class="ic" aria-hidden="true"><use href="#i-yoga"/></svg><svg class="ic" aria-hidden="true"><use href="#i-kick"/></svg><svg class="ic" aria-hidden="true"><use href="#i-group"/></svg></div><strong aria-hidden="true">4</strong><h3>Bốn bộ môn</h3><p>Gym, yoga, kickfit, Group‑X.</p></div>
+        <div class="perk perk--pic"><img class="bw" src="https://images.unsplash.com/photo-1750698545009-679820502908?w=700&h=700&fit=crop&q=75&auto=format&crop=focalpoint&fp-y=.62" width="700" height="700" alt="Huấn luyện viên mặc áo in chữ Coach" loading="lazy"><h3>Có người hướng dẫn</h3><p>Chỉ tư thế, chọn mức tạ buổi đầu.</p></div>
+        <div class="perk perk--pic"><img class="bw" src="https://images.unsplash.com/photo-1682917265568-3838d264f105?w=700&h=700&fit=crop&q=75&auto=format&crop=focalpoint&fp-y=.64" width="700" height="700" alt="Cô gái giãn vai trong nắng" loading="lazy"><h3>Xông hơi, thả lỏng</h3><p>Phòng xông hơi khô sau buổi tập.</p></div>
+        <div class="perk perk--time"><strong>6:00<br>22:00</strong><h3>Mở cửa mỗi ngày</h3><p>Trước hay sau giờ làm đều kịp.</p></div>
+      </div>
+    </section>
+
+    <section class="section dark" id="hoi-vien">
+      <div class="wrap">
+        <h2 class="title reveal">Đặc quyền<br>hội viên</h2>
+
+        <svg width="0" height="0" class="mcard-defs" aria-hidden="true"><defs>
+          <clipPath id="mc-shape"><path d="M20 0H134C145 0 151 3 159 11L179 31C186 38 191 40 202 40H280Q300 40 300 60V414Q300 434 280 434H20Q0 434 0 414V20Q0 0 20 0Z"/></clipPath>
+          <linearGradient id="mc-sheen" gradientTransform="rotate(18 .5 .5)"><stop offset=".2" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset=".8" stop-color="#fff" stop-opacity="0"/></linearGradient>
+          <linearGradient id="mc-goldtext" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0a8"/><stop offset=".45" stop-color="#e6b91f"/><stop offset=".7" stop-color="#fbe27a"/><stop offset="1" stop-color="#c4940f"/></linearGradient>
+          <linearGradient id="mc-golddeep" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a87a08"/><stop offset="1" stop-color="#7d5704"/></linearGradient>
+          <pattern id="mc-holo" width="1" height="1" patternContentUnits="objectBoundingBox" viewBox="0 0 660 660" preserveAspectRatio="xMidYMid slice"><image href="assets/card-holo.webp" width="660" height="955"/></pattern>
+        </defs></svg>
+        <div class="plans" tabindex="-1">
+          <form class="plan plan--gold" data-plan="Gold">
+            <div class="mcard mcard--gold" aria-hidden="true"><svg viewBox="0 0 300 434">
+              <g clip-path="url(#mc-shape)">
+                <image href="assets/card-gold.webp" width="300" height="434" preserveAspectRatio="xMidYMid slice"/>
+                <path class="mcard__mark" d="M1 10h2v4H1zM3.5 6.5h3v11h-3zM7 4.5h3v15H7zM10 11h4v2h-4zM14 4.5h3v15h-3zM17.5 6.5h3v11h-3zM21 10h2v4h-2z" transform="translate(212 122) rotate(-32) scale(6.4) translate(-12 -12)"/>
+                <text class="mcard__tier" text-anchor="end" transform="translate(62 24) rotate(-90)">GOLD</text>
+                <text class="mcard__name" x="276" y="302" text-anchor="end">NGUYỄN VĂN MẪU</text>
+                <text class="mcard__no" x="276" y="326" text-anchor="end">Số thẻ <tspan>00001</tspan></text>
+                <path class="mcard__rule" d="M24 350H276"/>
+                <text class="mcard__brand" x="24" y="394">GYM DEMO</text>
+                <text class="mcard__type" text-anchor="end"><tspan x="276" y="384">THẺ</tspan><tspan x="276" y="403">HỘI VIÊN</tspan></text>
+                <rect class="mcard__sheen" x="-260" y="-60" width="200" height="560" fill="url(#mc-sheen)"/>
+              </g>
+              <path class="mcard__edge" d="M20 0H134C145 0 151 3 159 11L179 31C186 38 191 40 202 40H280Q300 40 300 60V414Q300 434 280 434H20Q0 434 0 414V20Q0 0 20 0Z"/>
+            </svg></div>
+            <div class="plan__body">
+              <h3>Gold</h3>
+              <p>Tập tất cả bộ môn tại một cơ sở bạn chọn.</p>
+              <fieldset>
+                <legend class="sr">Thời hạn gói Gold</legend>
+                <label class="term"><input type="radio" name="gold" value="12 tháng, 11.000.000đ" checked><span class="term__box"><span class="term__time">12 tháng</span><s><span class="sr">Giá gốc </span>12.650.000đ</s><span class="term__price"><strong>11.000.000đ</strong><small>917.000đ/tháng</small></span></span></label>
+                <label class="term"><input type="radio" name="gold" value="18 tháng, 14.500.000đ"><span class="term__box"><span class="term__time">18 tháng</span><s><span class="sr">Giá gốc </span>16.675.000đ</s><span class="term__price"><strong>14.500.000đ</strong><small>806.000đ/tháng</small></span></span></label>
+              </fieldset>
+              <button class="btn btn--line btn--full">Mua gói Gold</button>
+            </div>
+          </form>
+          <form class="plan plan--vip" data-plan="VIP">
+            <div class="mcard mcard--vip" aria-hidden="true"><svg viewBox="0 0 300 434">
+              <g clip-path="url(#mc-shape)">
+                <image href="assets/card-vip.webp" width="300" height="434" preserveAspectRatio="xMidYMid slice"/>
+                <path class="mcard__mark" d="M1 10h2v4H1zM3.5 6.5h3v11h-3zM7 4.5h3v15H7zM10 11h4v2h-4zM14 4.5h3v15h-3zM17.5 6.5h3v11h-3zM21 10h2v4h-2z" transform="translate(212 122) rotate(-32) scale(6.4) translate(-12 -12)"/>
+                <text class="mcard__tier" text-anchor="end" transform="translate(62 24) rotate(-90)">V.I.P</text>
+                <text class="mcard__name" x="276" y="302" text-anchor="end">NGUYỄN VĂN MẪU</text>
+                <text class="mcard__no" x="276" y="326" text-anchor="end">Số thẻ <tspan>00001</tspan></text>
+                <path class="mcard__rule" d="M24 350H276"/>
+                <text class="mcard__brand" x="24" y="394">GYM DEMO</text>
+                <text class="mcard__type" text-anchor="end"><tspan x="276" y="384">THẺ</tspan><tspan x="276" y="403">HỘI VIÊN</tspan></text>
+                <rect class="mcard__sheen" x="-260" y="-60" width="200" height="560" fill="url(#mc-sheen)"/>
+              </g>
+              <path class="mcard__edge" d="M20 0H134C145 0 151 3 159 11L179 31C186 38 191 40 202 40H280Q300 40 300 60V414Q300 434 280 434H20Q0 434 0 414V20Q0 0 20 0Z"/>
+            </svg></div>
+            <div class="plan__body">
+              <h3>V.I.P</h3>
+              <p>Thêm hồ bơi, 10 buổi tập cùng HLV và một thẻ phụ.</p>
+              <fieldset>
+                <legend class="sr">Thời hạn gói VIP</legend>
+                <label class="term"><input type="radio" name="vip" value="12 tháng, 33.000.000đ" checked><span class="term__box"><span class="term__time">12 tháng</span><s><span class="sr">Giá gốc </span>37.950.000đ</s><span class="term__price"><strong>33.000.000đ</strong><small>2.750.000đ/tháng</small></span></span></label>
+                <label class="term"><input type="radio" name="vip" value="24 tháng, 52.000.000đ"><span class="term__box"><span class="term__time">24 tháng</span><s><span class="sr">Giá gốc </span>59.800.000đ</s><span class="term__price"><strong>52.000.000đ</strong><small>2.167.000đ/tháng</small></span></span></label>
+              </fieldset>
+              <button class="btn btn--yellow btn--full">Mua gói VIP</button>
+            </div>
+          </form>
+          <form class="plan plan--diamond" data-plan="Diamond">
+            <div class="mcard mcard--diamond" aria-hidden="true"><svg viewBox="0 0 300 434">
+              <g clip-path="url(#mc-shape)">
+                <image href="assets/card-diamond.webp" width="300" height="434" preserveAspectRatio="xMidYMid slice"/>
+                <path class="mcard__mark" d="M1 10h2v4H1zM3.5 6.5h3v11h-3zM7 4.5h3v15H7zM10 11h4v2h-4zM14 4.5h3v15h-3zM17.5 6.5h3v11h-3zM21 10h2v4h-2z" transform="translate(212 122) rotate(-32) scale(6.4) translate(-12 -12)"/>
+                <text class="mcard__tier" text-anchor="end" transform="translate(62 24) rotate(-90)">DIAMOND</text>
+                <text class="mcard__name" x="276" y="302" text-anchor="end">NGUYỄN VĂN MẪU</text>
+                <text class="mcard__no" x="276" y="326" text-anchor="end">Số thẻ <tspan>00001</tspan></text>
+                <path class="mcard__rule" d="M24 350H276"/>
+                <text class="mcard__brand" x="24" y="394">GYM DEMO</text>
+                <text class="mcard__type" text-anchor="end"><tspan x="276" y="384">THẺ</tspan><tspan x="276" y="403">HỘI VIÊN</tspan></text>
+                <rect class="mcard__sheen" x="-260" y="-60" width="200" height="560" fill="url(#mc-sheen)"/>
+              </g>
+              <path class="mcard__edge" d="M20 0H134C145 0 151 3 159 11L179 31C186 38 191 40 202 40H280Q300 40 300 60V414Q300 434 280 434H20Q0 434 0 414V20Q0 0 20 0Z"/>
+            </svg></div>
+            <div class="plan__body">
+              <h3>Diamond</h3>
+              <p>Tập ở mọi cơ sở và dẫn thêm một người đi cùng.</p>
+              <fieldset>
+                <legend class="sr">Thời hạn gói Diamond</legend>
+                <label class="term"><input type="radio" name="diamond" value="12 tháng, 22.500.000đ" checked><span class="term__box"><span class="term__time">12 tháng</span><s><span class="sr">Giá gốc </span>25.875.000đ</s><span class="term__price"><strong>22.500.000đ</strong><small>1.875.000đ/tháng</small></span></span></label>
+                <label class="term"><input type="radio" name="diamond" value="18 tháng, 28.000.000đ"><span class="term__box"><span class="term__time">18 tháng</span><s><span class="sr">Giá gốc </span>32.200.000đ</s><span class="term__price"><strong>28.000.000đ</strong><small>1.556.000đ/tháng</small></span></span></label>
+                <label class="term"><input type="radio" name="diamond" value="7 tháng, 9.563.000đ"><span class="term__box"><span class="term__time">7 tháng</span><span class="term__price"><strong>9.563.000đ</strong><small>1.366.000đ/tháng</small></span></span></label>
+              </fieldset>
+              <button class="btn btn--line btn--full">Mua gói Diamond</button>
+            </div>
+          </form>
+        </div>
+        <p class="note">Giá mẫu. Giá mỗi tháng đã làm tròn, thanh toán một lần cho cả gói.</p>
+
+        <details class="compare">
+          <summary>So sánh quyền lợi hội viên</summary>
+          <div class="pick" role="group" aria-label="Chọn gói để xem">
+            <button type="button" data-col="1" aria-pressed="true">Gold</button>
+            <button type="button" data-col="2" aria-pressed="false">Diamond</button>
+            <button type="button" data-col="3" aria-pressed="false">VIP</button>
+          </div>
+          <table data-col="1">
+            <thead><tr><th scope="col">Quyền lợi</th><th scope="col">Gold</th><th scope="col">Diamond</th><th scope="col">VIP</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Nơi tập</th><td>Một cơ sở</td><td>Mọi cơ sở</td><td>Mọi cơ sở</td></tr>
+              <tr><th scope="row">Gym, yoga, kickfit, Group-X</th><td>Có</td><td>Có</td><td>Có</td></tr>
+              <tr><th scope="row">Tủ đồ, xông hơi khô, nước uống</th><td>Có</td><td>Có</td><td>Có</td></tr>
+              <tr><th scope="row">Buổi tập cùng HLV cho hội viên mới</th><td>2 buổi</td><td>5 buổi</td><td>10 buổi</td></tr>
+              <tr><th scope="row">Gửi xe miễn phí</th><td>Không</td><td>Có</td><td>Có</td></tr>
+              <tr><th scope="row">Khăn tắm, khăn tập</th><td>Không</td><td>Có</td><td>Có</td></tr>
+              <tr><th scope="row">Dẫn một người đi cùng</th><td>Không</td><td>Có</td><td>Có</td></tr>
+              <tr><th scope="row">Nước suối đóng chai</th><td>Không</td><td>Không</td><td>Có</td></tr>
+              <tr><th scope="row">Hồ bơi</th><td>Không</td><td>Không</td><td>Có</td></tr>
+              <tr><th scope="row">Giữ chỗ lớp trước</th><td>Không</td><td>Không</td><td>48 tiếng</td></tr>
+              <tr><th scope="row">Thẻ phụ có quyền lợi như Gold</th><td>Không</td><td>Không</td><td>Có</td></tr>
+            </tbody>
+          </table>
+        </details>
+      </div>
+    </section>
+
+    <section class="section pale" id="kien-thuc">
+      <div class="wrap news">
+        <div class="news__intro">
+          <h2 class="title reveal">Kiến thức<br>tập luyện</h2>
+          <p>Bài ngắn cho người mới: bắt đầu từ đâu, tập gì trước và khi nào nên nghỉ.</p>
+        </div>
+        <div class="news__list">
+          <article>
+            <img src="https://images.unsplash.com/photo-1747240549807-fc3962949818?w=800&q=75&auto=format" width="800" height="560" loading="lazy" alt="Người tập pilates trên máy reformer">
+            <div class="news__text"><h3><button type="button" data-article="pilates">Pilates cho người mới: ba động tác đầu tiên</button></h3>
+            <p>Tập tại nhà với một tấm thảm, không cần máy.</p></div>
+          </article>
+          <article>
+            <img src="https://images.unsplash.com/photo-1605296867304-46d5465a13f1?w=800&q=75&auto=format" width="800" height="560" loading="lazy" alt="Người đàn ông chuẩn bị kéo tạ đòn">
+            <div class="news__text"><h3><button type="button" data-article="weight">Chọn mức tạ nào cho buổi đầu?</button></h3>
+            <p>Cách thử tạ để vừa sức mà vẫn giữ đúng tư thế.</p></div>
+          </article>
+          <article>
+            <img src="https://images.unsplash.com/photo-1731955138804-bd7b0143bec4?w=800&q=75&auto=format" width="800" height="560" loading="lazy" alt="Cô gái nghỉ tay bên bao cát">
+            <div class="news__text"><h3><button type="button" data-article="boxing">Lần đầu tập đấm bốc cần chuẩn bị gì</button></h3>
+            <p>Găng, băng quấn tay và những điều nên hỏi HLV.</p></div>
+          </article>
+          <article>
+            <img src="https://images.unsplash.com/photo-1641337221253-fdc7237f6b61?w=800&q=75&auto=format" width="800" height="560" loading="lazy" alt="Người đàn ông cuốn tạ đơn tập tay trước">
+            <div class="news__text"><h3><button type="button" data-article="muscle">Các nhóm cơ lớn và cách chia lịch tập</button></h3>
+            <p>Lịch ba buổi một tuần, đủ chân, lưng, ngực và vai.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section dark tool" id="cong-cu">
+      <img class="tool__bg" src="https://images.unsplash.com/photo-1641337221253-fdc7237f6b61?w=1600&q=75&auto=format" srcset="https://images.unsplash.com/photo-1641337221253-fdc7237f6b61?w=960&q=75&auto=format 960w, https://images.unsplash.com/photo-1641337221253-fdc7237f6b61?w=1600&q=75&auto=format 1600w" sizes="100vw" width="1600" height="1067" alt="" loading="lazy">
+      <div class="wrap tool__grid">
+        <div><h2 class="title reveal">Tính BMI<br>và calo mỗi ngày</h2>
+          <form class="bmi" id="bmi">
+            <fieldset class="seg"><legend>Giới tính</legend><label><input type="radio" name="sex" value="m" checked><span>Nam</span></label><label><input type="radio" name="sex" value="f"><span>Nữ</span></label></fieldset>
+            <div class="range"><label for="b-age">Tuổi</label><output for="b-age"></output><input id="b-age" type="range" min="18" max="75" value="28"></div>
+            <div class="range"><label for="b-h">Chiều cao</label><output for="b-h"></output><input id="b-h" type="range" min="140" max="200" value="168"></div>
+            <div class="range"><label for="b-w">Cân nặng</label><output for="b-w"></output><input id="b-w" type="range" min="38" max="130" value="64"></div>
+            <div class="act"><label for="b-act">Mức vận động</label><select id="b-act"><option value="1.2">Ít vận động</option><option value="1.375">Tập 1 đến 3 buổi mỗi tuần</option><option value="1.55" selected>Tập 3 đến 5 buổi mỗi tuần</option><option value="1.725">Tập 6 đến 7 buổi mỗi tuần</option></select></div>
+          </form></div>
+        <div class="result"><p>BMI của bạn</p><strong id="r-bmi"></strong><b id="r-text" aria-live="polite"></b>
+          <div class="scale" aria-hidden="true"><i id="r-pin"></i></div><div class="scale__labels" aria-hidden="true"><span>18,5</span><span>23</span><span>25</span></div>
+          <dl><div><dt>Giữ cân</dt><dd id="r-keep"></dd></div><div><dt>Giảm cân từ từ</dt><dd id="r-cut"></dd></div><div><dt>Tăng cân từ từ</dt><dd id="r-gain"></dd></div></dl>
+          <p class="small">Ước tính cho người từ 18 tuổi, theo ngưỡng BMI cho người châu Á. Không dùng khi mang thai hoặc thay cho tư vấn y tế.</p></div>
+      </div>
+    </section>
+
+    <section class="section yellow" id="tien-ich"><div class="wrap"><h2 class="title reveal">Có gì trong<br>phòng tập</h2><ul class="tiles"><li><svg class="ic" aria-hidden="true"><use href="#i-gym"/></svg>Khu tạ tự do</li><li><svg class="ic" aria-hidden="true"><use href="#i-rack"/></svg>Khu máy tập</li><li><svg class="ic" aria-hidden="true"><use href="#i-run"/></svg>Khu cardio</li><li><svg class="ic" aria-hidden="true"><use href="#i-yoga"/></svg>Phòng yoga</li><li><svg class="ic" aria-hidden="true"><use href="#i-kick"/></svg>Phòng kickfit</li><li><svg class="ic" aria-hidden="true"><use href="#i-group"/></svg>Phòng Group‑X</li><li><svg class="ic" aria-hidden="true"><use href="#i-steam"/></svg>Xông hơi khô</li><li><svg class="ic" aria-hidden="true"><use href="#i-pool"/></svg>Hồ bơi<small>Gói VIP</small></li><li><svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg>Tủ đồ</li><li><svg class="ic" aria-hidden="true"><use href="#i-water"/></svg>Nước uống</li><li><svg class="ic" aria-hidden="true"><use href="#i-towel"/></svg>Khăn tập<small>Từ Diamond</small></li><li><svg class="ic" aria-hidden="true"><use href="#i-bike"/></svg>Gửi xe miễn phí<small>Từ Diamond</small></li></ul></div></section>
+  </main>
+
+  <footer class="footer dark">
+    <div class="wrap">
+      <div class="promo">
+        <div>
+          <h2>Nhận thông tin khuyến mãi</h2>
+          <p>Chúng tôi chỉ nhắn khi có ưu đãi mới.</p>
+        </div>
+        <form class="promo__form js-form" novalidate data-done="Thông tin hợp lệ. Đây là bản demo nên chưa gửi đi đâu.">
+          <div class="field field--box">
+            <label for="p-name">Họ và tên</label>
+            <input id="p-name" name="name" autocomplete="name" required aria-describedby="p-name-e">
+            <p class="error" id="p-name-e" aria-live="polite"></p>
+          </div>
+          <div class="field field--box">
+            <label for="p-phone">Số điện thoại</label>
+            <input id="p-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required aria-describedby="p-phone-e">
+            <p class="error" id="p-phone-e" aria-live="polite"></p>
+          </div>
+          <button class="btn btn--yellow">Nhận ưu đãi</button>
+          <p class="done" aria-live="polite"></p>
+        </form>
+      </div>
+      <div class="footer__cols">
+        <div>
+          <a class="logo" href="#main" aria-label="GYM DEMO, về đầu trang"><b>GYM</b><span>DEMO</span></a>
+          <p>Mở cửa 6:00 đến 22:00 mỗi ngày.</p>
+        </div>
+        <nav aria-label="Menu cuối trang">
+          <h3>Khám phá</h3>
+          <a href="#bo-mon">Bộ môn</a><a href="#phong-tap">Phòng tập</a><a href="#hoi-vien">Hội viên</a><a href="#kien-thuc">Kiến thức</a><a href="#cong-cu">Tính BMI</a>
+        </nav>
+        <div>
+          <h3>Cơ sở</h3>
+          <p>Quận 2</p><p>Quận 8</p><p>Thủ Đức</p>
+        </div>
+        <div>
+          <h3>Chăm sóc khách hàng</h3>
+          <p>Hotline: đang cập nhật</p><p>Email: đang cập nhật</p>
+        </div>
+      </div>
+      <p class="credit">Bản demo giao diện. Ảnh minh họa từ Unsplash.</p>
+    </div>
+  </footer>
+
+  <dialog class="dialog" id="buy" aria-labelledby="buy-title">
+    <button class="close" type="button" aria-label="Đóng"></button>
+    <h2 id="buy-title">Mua gói</h2>
+    <p id="buy-sum"></p>
+    <form class="form js-form" novalidate data-done="Thông tin hợp lệ. Đây là bản demo nên chưa tạo đơn hàng.">
+      <div class="field"><label for="b-name">Họ và tên</label><input id="b-name" name="name" autocomplete="name" required aria-describedby="b-name-e"><p class="error" id="b-name-e" aria-live="polite"></p></div>
+      <div class="field"><label for="b-phone">Số điện thoại</label><input id="b-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required aria-describedby="b-phone-e"><p class="error" id="b-phone-e" aria-live="polite"></p></div>
+      <button class="btn btn--black btn--full">Gửi yêu cầu mua</button>
+      <p class="done" aria-live="polite"></p>
+    </form>
+  </dialog>
+
+  <dialog class="dialog" id="read" aria-labelledby="read-title">
+    <button class="close" type="button" aria-label="Đóng"></button>
+    <h2 id="read-title"></h2>
+    <div id="read-body"></div>
+  </dialog>
+
+  <div class="float"><a class="float__top" href="#main" aria-label="Lên đầu trang"><svg class="ic" aria-hidden="true"><use href="#i-up"/></svg></a><a class="float__call" href="#tap-thu"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg>Nhờ gọi lại</a></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
