@@ -52,6 +52,3 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--u23-yellow); ou
   .u23-logo > span { font-size: 15px; }
   .u23-top-hours { font-size: 12px; }
 }
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { animation: none !important; transition: none !important; }
-}

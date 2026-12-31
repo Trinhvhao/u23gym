@@ -253,3 +253,44 @@
   .sis-hero-video .sis-btn-default .sis-btn-text { padding-left: 10px; padding-right: 10px; font-size: 14px; }
   .u23-callbar a { font-size: 14px; }
 }
+
+/* Chuyển động: phần đi cùng nang-cap.js. Lớp u23-motion chỉ có khi máy không bật giảm chuyển động. */
+.u23-motion .section, .u23-motion .main-footer { overflow-x: clip; }
+.u23-motion .sis-hero-video { overflow: hidden; }
+
+/* Hơi nước ở ô xông hơi. */
+.u23-sauna { position: relative; overflow: hidden; }
+.u23-steam { position: absolute; inset: 0; pointer-events: none; z-index: 1; }
+.u23-steam i { position: absolute; bottom: -30%; width: 55%; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(closest-side, rgba(255, 255, 255, .3), rgba(255, 255, 255, 0)); opacity: 0; animation: u23-steam 7s ease-out infinite; }
+.u23-steam i:nth-child(1) { left: -8%; }
+.u23-steam i:nth-child(2) { left: 24%; animation-delay: 1.8s; }
+.u23-steam i:nth-child(3) { left: 52%; animation-delay: 3.6s; }
+.u23-steam i:nth-child(4) { left: 12%; animation-delay: 5.2s; }
+@keyframes u23-steam {
+  25% { opacity: .9; }
+  100% { transform: translate(14%, -190%) scale(1.7); opacity: 0; }
+}
+
+/* Vệt sáng lướt qua nút chính ở màn đầu. */
+.herohome-video-section .sis-btn-default.accent { position: relative; overflow: hidden; }
+.herohome-video-section .sis-btn-default.accent::after { content: ""; position: absolute; inset: 0 auto 0 0; width: 40%; background: linear-gradient(100deg, transparent, rgba(255, 255, 255, .75), transparent); transform: translateX(-120%); animation: u23-shine 5s ease-in-out 3s infinite; pointer-events: none; }
+@keyframes u23-shine { 22%, 100% { transform: translateX(270%); } }
+
+/* Chữ sáng dần: nền chạy liền qua các dòng. */
+.u23-read { color: transparent; background: linear-gradient(#e6e6e6, #e6e6e6) 0 0 / 100% 100% no-repeat, linear-gradient(#4a4a4a, #4a4a4a); -webkit-background-clip: text; background-clip: text; }
+
+/* Hai tấm vàng che khung video. */
+.u23-shut { position: absolute; z-index: 3; inset: 0 50% 0 0; background: var(--accent-color); pointer-events: none; will-change: transform; }
+.u23-shut-2 { inset: 0 0 0 50%; }
+.u23-rows .u23-shut { inset: 0 0 50%; }
+.u23-rows .u23-shut-2 { inset: 50% 0 0; }
+
+/* Nhẹ máy: phần khuất thì ngừng lặp; lớp mờ nền gần như không thấy trên nền tối nhưng rất tốn khi cuộn. */
+.u23-idle, .u23-idle *, .u23-idle *::before, .u23-idle *::after { animation-play-state: paused !important; }
+@media (min-width: 768px) { .u23-motion .section > .container { will-change: transform, opacity; } }
+.u23-motion body *:not(.sis-header-sticky) { -webkit-backdrop-filter: none; backdrop-filter: none; }
+.u23-motion .videocard { background-color: rgba(28, 28, 28, .82); }
+
+/* Tấm chéo cùng màu nền trượt khỏi ảnh giới thiệu. */
+.u23-wipe { position: absolute; z-index: 2; inset: 0 -22%; background: #080808; transform: skewX(-14deg); will-change: transform; pointer-events: none; }
+.u23-motion .sis-whychoose-mainimage, .u23-motion .sis-whychoose-rightimage, .u23-motion .sis-scroll-ticker-section .sis-scroll-container { will-change: transform; }

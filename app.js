@@ -41,7 +41,6 @@ tabs.forEach((tab, i) => {
 });
 
 /* Slider ảnh: nút, chấm và kéo tay đều dùng chung một dải cuộn */
-const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 $$('.slider').forEach((slider) => {
   const track = $('.slider__track', slider);
   const slides = [...track.children];
@@ -49,7 +48,7 @@ $$('.slider').forEach((slider) => {
   let now = 0;
   const go = (i) => {
     const n = (i + slides.length) % slides.length;
-    track.scrollTo({ left: n * track.clientWidth, behavior: calm ? 'auto' : 'smooth' });
+    track.scrollTo({ left: n * track.clientWidth, behavior: 'smooth' });
   };
   dots.forEach((dot, i) => dot.addEventListener('click', () => go(i)));
   $('.arrow--prev', slider).addEventListener('click', () => go(now - 1));
@@ -221,7 +220,7 @@ $$('[data-article]').forEach((button) => button.addEventListener('click', () => 
 }));
 
 /* Thẻ hội viên nghiêng theo con trỏ */
-if (matchMedia('(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)').matches) {
+if (matchMedia('(hover: hover) and (pointer: fine)').matches) {
   $$('.mcard').forEach((card) => {
     card.addEventListener('pointermove', (e) => {
       const r = card.getBoundingClientRect();

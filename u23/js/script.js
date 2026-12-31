@@ -209,7 +209,10 @@
     // Back to Top
     const backToTop = document.getElementById('backToTop');
     if (backToTop) {
-        $window.on('scroll', () => backToTop.classList.toggle('show', window.scrollY > 300));
+        // Mốc ở 300px đầu trang thay cho việc đọc vị trí cuộn liên tục (việc đó bắt trình duyệt tính lại bố cục).
+        const mark = document.body.appendChild(document.createElement('div'));
+        mark.style.cssText = 'position:absolute;top:0;left:0;width:1px;height:300px;pointer-events:none';
+        new IntersectionObserver(([e]) => backToTop.classList.toggle('show', !e.isIntersecting)).observe(mark);
         backToTop.addEventListener('click', e => {
             e.preventDefault();
             window.scrollTo({
