@@ -122,8 +122,14 @@ $$('.compare td').forEach((td) => {
 document.documentElement.classList.add('js');
 const reveal = new IntersectionObserver((entries) => entries.forEach((e) => {
   if (e.isIntersecting) { e.target.classList.add('is-in'); reveal.unobserve(e.target); }
-}));
+}), { rootMargin: '0px 0px -8% 0px' });
 $$('.reveal').forEach((el) => reveal.observe(el));
+// Các nhóm thẻ hiện lần lượt khi cuộn tới; kiểu chuyển động nằm ở cuối styles.css
+$$('.facts ul, .split:not([role="tabpanel"]), .ticket, .coach__list, .clubs, .trial__grid, .perks, .plans, .news__list, .tool__grid, .tiles').forEach((group) => {
+  group.classList.add('show');
+  [...group.children].forEach((child, i) => child.style.setProperty('--i', i));
+  reveal.observe(group);
+});
 // Nút nổi ẩn ở đầu trang và ở chân trang để không che nút khác
 const covered = new Set();
 const edges = new IntersectionObserver((entries) => {
